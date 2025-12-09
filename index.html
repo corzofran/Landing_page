@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DataHub - Plataforma de Gestión de Datos</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navegación -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-icon">📊</span>
+                <span class="logo-text">DataHub</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#comentarios">Comentarios</a></li>
+                <li><a href="#galeria">Galería</a></li>
+                <li><a href="#articulos">Artículos</a></li>
+            </ul>
+            <button class="nav-toggle" id="navToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="inicio">
+        <div class="hero-background"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">Gestiona tus datos con <span class="highlight">inteligencia</span></h1>
+            <p class="hero-subtitle">DataHub es la plataforma integral para visualizar, analizar y gestionar toda tu información en un solo lugar. Conecta con APIs, visualiza datos en tiempo real y toma decisiones informadas.</p>
+            <div class="hero-buttons">
+                <button class="btn btn-primary" id="loadDataBtn">Cargar Datos</button>
+                <button class="btn btn-secondary">Explorar Demo</button>
+            </div>
+            <div class="hero-stats">
+                <div class="stat">
+                    <span class="stat-number">10K+</span>
+                    <span class="stat-label">Usuarios</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number">50M+</span>
+                    <span class="stat-label">Datos Procesados</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number">99.9%</span>
+                    <span class="stat-label">Uptime</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Características -->
+    <section class="features">
+        <div class="container">
+            <h2 class="section-title">¿Por qué elegir DataHub?</h2>
+            <p class="section-subtitle">Una plataforma completa con todas las herramientas que necesitas</p>
+            
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">⚡</div>
+                    <h3>Velocidad Extrema</h3>
+                    <p>Procesamiento de datos en tiempo real con tecnología de última generación.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🔒</div>
+                    <h3>Seguridad Total</h3>
+                    <p>Cifrado de extremo a extremo y cumplimiento con estándares internacionales.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📈</div>
+                    <h3>Análisis Avanzado</h3>
+                    <p>Visualizaciones interactivas y reportes personalizables en segundos.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🌐</div>
+                    <h3>Integración Simple</h3>
+                    <p>Conecta con más de 100 APIs y servicios externos sin complicaciones.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de Comentarios -->
+    <section class="data-section" id="comentarios">
+        <div class="container">
+            <div class="section-header">
+                <div>
+                    <h2 class="section-title">💬 Comentarios de Usuarios</h2>
+                    <p class="section-description">Opiniones y feedback de nuestra comunidad</p>
+                </div>
+                <span class="badge">Post #1</span>
+            </div>
+            <div id="comments-container" class="comments-grid">
+                <!-- Los comentarios se cargarán aquí dinámicamente -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de Galería -->
+    <section class="data-section alternate" id="galeria">
+        <div class="container">
+            <div class="section-header">
+                <div>
+                    <h2 class="section-title">🖼️ Galería Multimedia</h2>
+                    <p class="section-description">Explora nuestra colección de imágenes y recursos visuales</p>
+                </div>
+                <span class="badge badge-green">Álbum #1</span>
+            </div>
+            <div id="photos-container" class="photos-grid">
+                <!-- Las fotos se cargarán aquí dinámicamente -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de Artículos -->
+    <section class="data-section" id="articulos">
+        <div class="container">
+            <div class="section-header">
+                <div>
+                    <h2 class="section-title">📝 Últimos Artículos</h2>
+                    <p class="section-description">Mantente actualizado con nuestras últimas publicaciones</p>
+                </div>
+                <span class="badge badge-purple">Top 5</span>
+            </div>
+            <div id="posts-container" class="posts-grid">
+                <!-- Los posts se cargarán aquí dinámicamente -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3 class="footer-title">
+                        <span class="logo-icon">📊</span>
+                        DataHub
+                    </h3>
+                    <p class="footer-text">La plataforma de gestión de datos más avanzada del mercado. Transforma tu información en conocimiento.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Producto</h4>
+                    <ul class="footer-links">
+                        <li><a href="#caracteristicas">Características</a></li>
+                        <li><a href="#precios">Precios</a></li>
+                        <li><a href="#integraciones">Integraciones</a></li>
+                        <li><a href="#api">API</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Recursos</h4>
+                    <ul class="footer-links">
+                        <li><a href="#documentacion">Documentación</a></li>
+                        <li><a href="#tutoriales">Tutoriales</a></li>
+                        <li><a href="#blog">Blog</a></li>
+                        <li><a href="#soporte">Soporte</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Empresa</h4>
+                    <ul class="footer-links">
+                        <li><a href="#nosotros">Nosotros</a></li>
+                        <li><a href="#contacto">Contacto</a></li>
+                        <li><a href="#privacidad">Privacidad</a></li>
+                        <li><a href="#terminos">Términos</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 DataHub. Todos los derechos reservados. | Datos de JSONPlaceholder API</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
